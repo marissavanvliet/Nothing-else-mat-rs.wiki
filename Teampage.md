@@ -91,3 +91,38 @@ Hypothese:
 Werkt de infrarood sensor van de Q-edison anders op verschillende kleuren. 
 
 Antwoord: Ja, op zwart en groen werkt de Q-edison goed terwijl op rood de lijn niet gevonden wordt.
+
+
+##  Analyse
+voldoende opdracht
+** Toepasselijkheid van menselijke maat op drones **
+beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
+        1. Wordt niet moe. 
+	2. Hij kent geen gevoelens  
+	3. Geen last van slecht weer
+	4. Mensen zijn de baas 
+	5. Hij kan zelf geen beslissing nemen. 
+        6. Heeft geen perceptie van bestaan. 
+        7. Kleinere foutmarge
+        8. Hij kan zijn context niet aanpassen.
+        9. Heeft instructies nodig.
+       10. Robots/drones werken volgens verwachting. 
+       11. Drones zijn niet creatief.
+       12. Geen persoonlijk. 
+       13. Robots zijn goed in Routine. 
+       14. Computers voorspellen. 
+       15. Drones kunnen voorspellen. 
+       16. Drones bevestigen. 
+       17. Drones hebben geen emotionele connectie. 
+       18. Ze kunnen beter onthouden (data wegschrijven).
+       19. Drones gehoorzamen alleen maar. 
+       20. Reageren op algoritme (kansberekening). 
+       21. Maken een onderscheid tussen input en output. 
+       22. Drones reageren op sensorische input. 
+       23. Reageren op basis van precisie. 
+       24. Multitasken. 
+       25. Geen moraal besef. 
+
+
+
+
