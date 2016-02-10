@@ -1,3 +1,5 @@
+https://docs.google.com/document/d/1uxUNDlwIM48P1s30KFJsaNJ-qpX9MRsEcZGYdnUdzBg/edit?usp=sharing
+
 # Week 1
 
 ##  Prototyping
