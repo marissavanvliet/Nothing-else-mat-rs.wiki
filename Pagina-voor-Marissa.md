@@ -1,8 +1,8 @@
 ### Week 1
-## Prototypen
-## Testen
-## analyseren
-## Ontwerpen
+#Prototypen
+#Testen
+#analyseren
+#Ontwerpen
 
 ### Week 2
 ## Prototypen
