@@ -1,6 +1,6 @@
-Prototyping
+### Prototyping
 ### ontdek de Q - edison 
-## wat kan de Q - edison
+### wat kan de Q - edison
 	vooruit rijden
 	achter rijden
 	objecten waarnemen
@@ -15,25 +15,25 @@ Prototyping
 	leert de omgeving kennen 
 	verschillende sensoren  
 
-## 	de sensoren
-# 	imput:
+###	de sensoren
+	imput:
 	neemt objecten waar
 	infrarood sensor voor dichtbij  obv reflectie 
 	infrarood sensor voor veraf 
 	sound sensor 
 	lichtsensor 
 	
-# 	Output 
+###	Output 
 	geluid bij transitie 
 	knipperende lampjes 
 	verandering van richting obv 
 	Stoppen met rijden 
 	
-# 	Hoe te programmeren 
+### Hoe te programmeren 
 	Met de software van Q edison
 	Vanuit browser pc en mobiel 
 	
-# 	welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? 
+### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? 
 	1. blijdschap 
 	2. Opgewekt 
 	3. verbazing 
