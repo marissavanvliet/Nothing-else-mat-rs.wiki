@@ -1,2 +1,3 @@
-Ik al mijn individuele opdrachten beschreven in het volgende Google doc document:
-[https://docs.google.com/document/d/16gMcUmB6x6X1jMbipcsfjdUL426O6N1Av5WpCRRccIQ/edit?usp=sharing](https://docs.google.com/document/d/16gMcUmB6x6X1jMbipcsfjdUL426O6N1Av5WpCRRccIQ/edit?usp=sharing)
+Ik heb al mijn individuele opdrachten opgeslagen in Google docs. Open de link voor meer informatie.
+
+[Google Doc - Marissa van Vliet](https://docs.google.com/document/d/16gMcUmB6x6X1jMbipcsfjdUL426O6N1Av5WpCRRccIQ/edit?usp=sharing)
