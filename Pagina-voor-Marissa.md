@@ -1,26 +1,2 @@
-### Week 1
-#Prototypen
-#Testen
-#analyseren
-#Ontwerpen
-
-### Week 2
-## Prototypen
-## Testen
-## Analyseren
-
-### Week 3
-## Prototypen
-## Testen
-## Analyseren
-## Ontwerpen
-
-### Week 4
-## Prototypen
-## Testen
-## Analyseren
-## Ontwerpen
-
-
-
-
+Ik al mijn individuele opdrachten beschreven in het volgende Google doc document:
+[https://docs.google.com/document/d/16gMcUmB6x6X1jMbipcsfjdUL426O6N1Av5WpCRRccIQ/edit?usp=sharing](https://docs.google.com/document/d/16gMcUmB6x6X1jMbipcsfjdUL426O6N1Av5WpCRRccIQ/edit?usp=sharing)
